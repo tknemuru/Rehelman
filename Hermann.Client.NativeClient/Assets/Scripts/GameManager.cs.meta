@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 0be94e50f94605149b74b6e5ca748d20
+timeCreated: 1519413522
+licenseType: Free
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - SlimeObject: {fileID: 1662190930104442, guid: 5317ee3e87cb5d640b43b949868e7ed2,
+      type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
