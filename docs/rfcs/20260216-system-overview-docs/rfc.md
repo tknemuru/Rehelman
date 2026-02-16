@@ -3,7 +3,7 @@
 | 項目 | 内容 |
 | :--- | :--- |
 | **作成者 (Author)** | Claude (AI) |
-| **ステータス** | Draft (起草中) |
+| **ステータス** | Accepted (承認済) |
 | **作成日** | 2026-02-16 |
 | **タグ** | docs, architecture, domain-model, api |
 | **関連リンク** | CLAUDE.md (System Overview Docs 規約) |
